@@ -1,0 +1,2 @@
+# Adhivik-vaid
+THIS IS MY FIRST GIT REPOSITORY
